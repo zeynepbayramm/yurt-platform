@@ -1,0 +1,97 @@
+
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --deep-pine: #173F3A;
+  --warm-ivory: #FAF9F6;
+  --sage: #DCE8DE;
+  --amber: #E6A15B;
+  --charcoal: #26332F;
+
+  --motion-fast: 160ms;
+  --motion-base: 280ms;
+  --motion-reveal: 480ms;
+
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.site-container {
+  width: min(calc(100% - 3rem), 80rem);
+  margin-inline: auto;
+}
+
+@media (min-width: 1024px) {
+  .site-container {
+    width: min(calc(100% - 5rem), 80rem);
+  }
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    margin: 0;
+    background: var(--warm-ivory);
+    color: var(--charcoal);
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    letter-spacing: -0.011em;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid var(--amber);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--sage);
+    color: var(--deep-pine);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

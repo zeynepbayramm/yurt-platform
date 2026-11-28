@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#E8E7DF"/>
+  <rect y="480" width="1200" height="195" fill="#D8DDD2"/>
+  <rect x="306" y="70" width="500" height="490" rx="14" fill="#F9F7F0"/>
+  <rect x="362" y="132" width="278" height="20" rx="10" fill="#536B62"/>
+  <rect x="362" y="183" width="390" height="12" rx="6" fill="#C6CEC5"/>
+  <rect x="362" y="211" width="376" height="12" rx="6" fill="#C6CEC5"/>
+  <rect x="362" y="239" width="395" height="12" rx="6" fill="#C6CEC5"/>
+  <rect x="362" y="285" width="345" height="12" rx="6" fill="#C6CEC5"/>
+  <rect x="362" y="313" width="386" height="12" rx="6" fill="#C6CEC5"/>
+  <rect x="362" y="341" width="320" height="12" rx="6" fill="#C6CEC5"/>
+  <path d="M372 452c44-42 67 29 119-6 27-18 45-11 62-1" stroke="#B27B3F" stroke-width="8" stroke-linecap="round"/>
+  <path d="m792 449 254-254 54 54-254 254-74 20 20-74z" fill="#173F3A"/>
+  <path d="m1010 231 54-54 54 54-54 54-54-54z" fill="#B27B3F"/>
+  <path d="m792 449 54 54-74 20 20-74z" fill="#D2B88E"/>
+  <rect x="862" y="450" width="180" height="18" rx="9" fill="#AEBBB3" transform="rotate(-45 862 450)"/>
+</svg>
