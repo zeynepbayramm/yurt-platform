@@ -12,6 +12,10 @@ type CityPageProps = {
   params: Promise<{ slug: string }>;
 };
 
+export async function generateStaticParams() {
+  return MOCK_CITIES.map(({ slug }) => ({ slug }));
+}
+
 export async function generateMetadata({
   params,
 }: CityPageProps): Promise<Metadata> {

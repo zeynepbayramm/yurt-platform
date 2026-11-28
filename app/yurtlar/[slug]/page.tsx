@@ -10,6 +10,10 @@ type DormPageProps = {
   params: Promise<{ slug: string }>;
 };
 
+export async function generateStaticParams() {
+  return MOCK_DORMS.map(({ slug }) => ({ slug }));
+}
+
 export async function generateMetadata({
   params,
 }: DormPageProps): Promise<Metadata> {

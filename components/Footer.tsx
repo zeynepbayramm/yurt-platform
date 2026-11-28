@@ -133,7 +133,7 @@ export default function Footer() {
         {/* Bottom copyright & disclaimer */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-[#E5E7E0] pt-8 text-xs text-[#849087] sm:flex-row">
           <p>
-            © {new Date().getFullYear()} yerin. platformu. Tüm hakları saklıdır.
+            © 2026 yerin. platformu. Tüm hakları saklıdır.
           </p>
           <p className="text-center sm:text-right">
             Tasarım prototipi · Fiyat ve işletme bilgileri örnek amaçlı hazırlanmıştır.

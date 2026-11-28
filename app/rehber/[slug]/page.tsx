@@ -9,6 +9,10 @@ type GuidePageProps = {
   params: Promise<{ slug: string }>;
 };
 
+export async function generateStaticParams() {
+  return MOCK_GUIDES.map(({ slug }) => ({ slug }));
+}
+
 export async function generateMetadata({
   params,
 }: GuidePageProps): Promise<Metadata> {

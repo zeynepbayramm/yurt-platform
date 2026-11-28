@@ -11,6 +11,10 @@ type UniPageProps = {
   params: Promise<{ slug: string }>;
 };
 
+export async function generateStaticParams() {
+  return MOCK_UNIVERSITIES.map(({ slug }) => ({ slug }));
+}
+
 export async function generateMetadata({
   params,
 }: UniPageProps): Promise<Metadata> {
